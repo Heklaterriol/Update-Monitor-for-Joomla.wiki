@@ -1,0 +1,1 @@
+Update Monitor for Joomla · Manual for version 1.5 · [Repository](https://github.com/Heklaterriol/Update-Monitor-for-Joomla) · [Report an issue](https://github.com/Heklaterriol/Update-Monitor-for-Joomla/issues)

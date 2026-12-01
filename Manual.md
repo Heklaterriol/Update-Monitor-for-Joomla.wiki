@@ -1,5 +1,3 @@
-# Manual
-
 ## The dashboard
 
 - **Joomla card:** shows the pending Joomla update (with its version step and severity) or confirms you are up to date.

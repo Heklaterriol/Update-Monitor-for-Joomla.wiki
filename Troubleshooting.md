@@ -17,6 +17,8 @@ Start with the **Activity Log** tab: it usually says what happened. The last sec
 | No severity is shown for an update | The extension author publishes no security information. Also check that *Read security info from changelogs* is on |
 | An update is marked Overdue but I need more time | Ignore it with a note and a date, or adjust the [remediation targets](Settings#remediation-targets) |
 | An extension I expected is missing from the vulnerable list | Matching is by name, type and author. The extension may be named differently in the list. Check the list itself at extensions.joomla.org |
+| A "possible match" for the Vulnerable Extensions List | The entry names no clear version range, so the monitor cannot tell whether your version is affected. Open the linked notice and compare. No message is sent for these |
+| Extensions listed under "No update source" that come with Joomla | Joomla's own extensions are recognised by the protected flag, the author "Joomla! Project" and Joomla's core list. If one still appears, report it as an issue with its name |
 | An update I ignored still appears in messages | It was ignored for a different version, or its date has passed. Open *Updates → Ignored* to check |
 | The home-screen module does not appear | Publish it in the list of Administrator Modules and give it a dashboard position. It is shown only to users who may use the monitor |
 | A check takes a long time | Normal for sites with many extensions: every update server is asked, then one changelog per update. Run it from cron, not the lazy scheduler. You can switch off *Read security info from changelogs* to save time |

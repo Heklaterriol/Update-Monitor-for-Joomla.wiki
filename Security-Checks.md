@@ -52,8 +52,8 @@ The Joomla project publishes a list of extensions with known vulnerabilities. Th
 **How an extension is matched with an entry.**
 
 1. The monitor asks the public list at most every 6 hours. It first fetches a small checksum; the full list is downloaded only if it changed, or immediately if your installed extensions changed.
-2. An entry matches an installed extension by **name**. If the entry carries installation data, its type (and, if both sides name one, its author) must agree as well.
-3. Components, packages, libraries, modules and templates may also match through the name in their technical identifier (for example `com_jce` and the entry "JCE"). **Plugins never match this way**, because many unrelated plugins share their name with a product.
+2. An entry matches an installed extension by its **name**, exactly (spelling, capitals and punctuation do not matter). If the entry carries installation data, its type (and, if both sides name one, its author) must agree as well.
+3. Technical identifiers are **not** used. Many unrelated extensions and plugins share a short technical name with a product, so a match on it would cause false alarms.
 4. An entry that fits several installed extensions (a component and its package, for example) is reported **once**, for the main extension. The others are named as *Also matches*.
 
 **How the version is judged.** The monitor decides only when it is clear:
@@ -62,18 +62,18 @@ The Joomla project publishes a list of extensions with known vulnerabilities. Th
 - An entry **without a patch**: affected only up to the most recent version the entry names as vulnerable.
 - If the entry names **no usable version range** (empty, or text such as "pre version 12.00"), or your version is not a plain number, the monitor cannot tell. It does **not** assume the worst.
 
-**Where the result goes.**
+**What you see.** Every finding names the **list entry** it is based on (*List entry: …*), so you can look it up on the list yourself.
 
 | Result | Listed as | Red banner | Announced |
 |---|---|---|---|
 | Your version is affected | *Vulnerable Extensions List* | yes | yes, once |
-| Unclear | *Vulnerable Extensions List: possible matches* (Low) | no | no |
+| Unclear (no usable version range) | Not shown by default | no | no |
 
-Both appear in the **Security risks** counter, and the tab shows both. Check the possible matches by hand: open the linked notice and compare it with your version.
+Entries that cannot be judged are hidden to avoid false alarms. If you want to see them anyway, switch on **Show possible matches of the Vulnerable Extensions List** (*Options → Security checks*). They then appear in a separate group *possible matches* with severity Low; they are not counted and never trigger a message.
 
 **Severity** is the risk level of the entry if it has one. Otherwise an entry without a patch counts as *High* and an entry with a patch as *Medium*.
 
-**What to do.** Read the linked notice, update if a patch exists, otherwise remove or replace the extension. Treat a match as a strong hint, not as proof: matching is by name and can be wrong, for example for renamed extensions or generic names.
+**What to do.** Read the linked notice, update if a patch exists, otherwise remove or replace the extension. Treat a match as a strong hint, not as proof: matching is by name and can be wrong, for example for renamed extensions or generic names. If a finding does not fit your site, compare it with the list entry shown in the finding. If the list shows nothing for the extension, please report it as an issue with the entry's title.
 
 A red banner on the dashboard appears as long as at least one affected extension is found.
 
@@ -93,21 +93,27 @@ Some versions have no known end date; they are not reported. If the service cann
 
 Extensions that are switched off but have a pending update. A disabled extension is still on your server and its files can often still be reached. Update it, or uninstall it if you no longer need it. Ignored updates are left out.
 
-### Update blind spots
+## Information: update sources
 
-Third-party extensions that Joomla cannot check for updates:
+At the bottom of the Security checks tab the monitor lists extensions that Joomla **cannot check for updates**. This is **information, not a warning**. It is not counted as a security risk and nothing is announced about it.
 
-| Finding | Meaning |
+| Information | Meaning |
 |---|---|
-| **No update source** | The extension has no update server. Updates must be checked by hand on the developer's site |
+| **No update source** | The extension has no update server. Many are updated together with another extension or were built for this site; check the others on the developer's site now and then |
 | **Update server disabled** | The update server exists but is switched off in Joomla's *Update Sites* list |
 | **Update server not checked recently** | The server has not been reached for the number of days set in the options (7 by default). It may be unreachable or the extension may be abandoned |
 
-Extensions that are part of a package are covered by the package and are not listed. Joomla's own extensions are never reported here: they are recognised by the *protected* flag, by the author "Joomla! Project" and by Joomla's list of core extensions.
+Not listed:
+
+- Joomla's own extensions, recognised by the *protected* flag, by the author "Joomla! Project" and by Joomla's list of core extensions.
+- Extensions that are part of a package: the package is checked instead.
+- Plugins and modules that are updated together with their component or package, recognised by matching names: the plugin group is named like the component (for example the plugins of *OSMap*), or the plugin's name contains the product's name (for example *System - Convert Forms*).
+
+You can switch the list off under [Settings](Settings#security-checks).
 
 ## Which findings are announced
 
-New findings from **vulnerable extensions** (affected versions, not possible matches) and **end of life** are sent by email and to your channels **once each**. If a finding disappears and later returns, it is announced again. *Disabled but outdated* and *blind spots* appear on the dashboard only. A threshold limits which findings are announced; see [Notifications](Notifications#thresholds).
+New findings from **vulnerable extensions** (affected versions only) and **end of life** are sent by email and to your channels **once each**. If a finding disappears and later returns, it is announced again. *Disabled but outdated* appears on the dashboard only. Information about update sources is never announced. A threshold limits which findings are announced; see [Notifications](Notifications#thresholds).
 
 ---
 ← Previous: [Updates and Ignoring](Updates-and-Ignoring) | Next: [Notifications](Notifications) →

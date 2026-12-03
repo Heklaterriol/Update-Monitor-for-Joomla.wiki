@@ -5,7 +5,7 @@
 | Term | Meaning |
 |---|---|
 | **Activity log** | The monitor's own record of what it did, see [History and Statistics](History-and-Statistics#activity-log) |
-| **Blind spot** | An extension Joomla cannot check for updates: no update server, a disabled one, or one not reached recently |
+| **Update source information** | The list at the bottom of the Security checks tab of extensions Joomla cannot check for updates. Information, not a warning |
 | **Changelog** | A file in which an extension author lists what changed in a version, including security fixes |
 | **Check** | One run of the monitor: ask for updates, read changelogs, run the security checks, record, announce. It is started by the *scheduler*, by *Run check now*, or by opening the monitor |
 | **Channel** | A destination for messages besides email: Slack, Teams, Discord, Telegram or a webhook |
@@ -20,7 +20,7 @@
 | **Resolved** | An update that is no longer open, for one of four reasons: installed, removed, superseded, withdrawn |
 | **Scheduled task** | An entry of Joomla's Scheduled Tasks that runs at an interval. The monitor's task starts a check |
 | **Scheduler** | The part of Joomla that runs scheduled tasks when they are due |
-| **Security risk** | A danger that exists without a pending update: vulnerable extension, end-of-life software, disabled and outdated extension, blind spot |
+| **Security risk** | A danger that exists without a pending update: vulnerable extension, end-of-life software, disabled and outdated extension |
 | **Security update** | A pending update that fixes a known security problem, as stated by the extension author |
 | **Severity** | The level of a security fix or risk: Low, Medium, High, Critical, or *level unknown* |
 | **Site URL** | The address of your site, used for links in messages. Needed with cron |

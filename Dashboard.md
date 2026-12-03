@@ -37,7 +37,7 @@ Click a counter to open its list.
 |---|---|---|
 | **Pending updates** | All open updates that you have not ignored, including Joomla | Updates tab |
 | **Security updates** | Open updates that fix a known security problem | Updates tab, filter *Security updates* |
-| **Security risks** | Dangers that exist even without a pending update: vulnerable extensions, end-of-life software, disabled and outdated extensions, extensions Joomla cannot check | Security checks tab |
+| **Security risks** | Dangers that exist even without a pending update: vulnerable extensions, end-of-life software, disabled and outdated extensions. Information about update sources is not counted | Security checks tab |
 | **Ignored** | Updates you chose to ignore | Updates tab, filter *Ignored* |
 | **Resolved (last 30 days)** | Updates closed in the last 30 days (installed, replaced or removed) | History tab, filter *Resolved* |
 

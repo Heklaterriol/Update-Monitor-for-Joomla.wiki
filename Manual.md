@@ -26,7 +26,7 @@ Joomla scheduler ──► check ──► dashboard, history, statistics
 | [Installation and Setup](Installation-and-Setup) | Install, create the scheduled task, make the scheduler run, first check |
 | [Dashboard](Dashboard) | The start page of the monitor, its counters, banners and the home-screen module |
 | [Updates and Ignoring](Updates-and-Ignoring) | The update list, severity and version marks, ignoring updates with a note and date |
-| [Security Checks](Security-Checks) | Vulnerable extensions, end-of-life software, disabled and outdated extensions, update blind spots |
+| [Security Checks](Security-Checks) | Vulnerable extensions, end-of-life software, disabled and outdated extensions, information about update sources |
 | [Notifications](Notifications) | What triggers a message, who gets it, thresholds, reminders, reports |
 | [Notification Channels](Notification-Channels) | Step-by-step setup for Slack, Microsoft Teams, Discord, Telegram and webhooks |
 | [Settings](Settings) | Every option, tab by tab, with defaults and advice |

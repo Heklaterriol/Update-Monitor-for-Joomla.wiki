@@ -127,7 +127,8 @@ The checks that look beyond pending updates. Background: [Security Checks](Secur
 |---|---|---|
 | **Check the Vulnerable Extensions List** | Yes | Compares installed extensions with the public list (extensions.joomla.org). No data about your site is sent. |
 | **Check PHP, database and Joomla end of life** | Yes | Looks up support end dates at endoflife.date. Only the product name is requested. |
-| **Report extensions without a working update source** | Yes | Lists extensions without update server, with a disabled update server, or with a server not reached recently. |
+| **Show possible matches of the Vulnerable Extensions List** | No | List entries without a clear version range cannot be judged and are hidden to avoid false alarms. Switched on, they appear as *possible matches* (Low severity, not counted, no message). |
+| **Show information about extensions without a working update source** | Yes | Lists, at the bottom of the Security checks tab, extensions without update server, with a disabled update server, or with a server not reached recently. This is information, not a warning, and is not counted as a risk. |
 | **Update server not checked after (days)** | 7 | After how many days without a successful check an update server counts as *not checked recently*. |
 | **Report disabled extensions that are outdated** | Yes | Lists disabled extensions that have a pending update. |
 | **Send emails about new security findings** | Yes | Announces new vulnerable-extension and end-of-life findings, once each. Follows the *Send emails after…* switches. |

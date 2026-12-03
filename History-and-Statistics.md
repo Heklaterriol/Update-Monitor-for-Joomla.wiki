@@ -83,7 +83,7 @@ The **Update Servers** tab lists the update sources that Joomla knows about:
 | Enabled | Whether Joomla uses the source |
 | Last checked | When Joomla last asked it |
 
-Look here when an extension never shows updates: a disabled source, a very old *Last checked* date or an unexpected address explain it. The [update blind spots](Security-Checks#update-blind-spots) on the Security checks tab point to the same problems.
+Look here when an extension never shows updates: a disabled source, a very old *Last checked* date or an unexpected address explain it. The [information about update sources](Security-Checks#information-update-sources) on the Security checks tab points to the same problems.
 
 ---
 ← Previous: [Settings](Settings) | Next: [Troubleshooting](Troubleshooting) →
